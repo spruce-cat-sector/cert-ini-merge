@@ -1,0 +1,1 @@
+Merges TLS certificate INI sections referenced via env vars into compact JSON while enforcing a strict max-lines cap.
