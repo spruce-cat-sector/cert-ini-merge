@@ -1,0 +1,7 @@
+# cert-ini-merge (spruce-cat-sector) local ignores
+target/
+.env.local
+Thumbs.db
+.DS_Store
+.env.*.local
+.direnv/
